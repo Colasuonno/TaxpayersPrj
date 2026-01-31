@@ -1,0 +1,4 @@
+testMode: property
+seqLen: 3000
+testLimit: 500000
+timestamp: [1, 1000000]  # Echidna farà variare il timestamp
